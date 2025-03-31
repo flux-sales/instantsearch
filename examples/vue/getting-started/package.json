@@ -17,7 +17,7 @@
     "@vitejs/plugin-vue2": "2.3.1",
     "vite": "5.0.7",
     "vite-plugin-commonjs": "0.10.0",
-    "vue-template-compiler": "2.7.14"
+    "vue-template-compiler": "2.7.16"
   },
   "browserslist": "Firefox 127, Chrome 125, IE 11"
 }
