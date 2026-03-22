@@ -50,7 +50,7 @@
   },
   "devDependencies": {
     "instantsearch.js": "4.77.3",
-    "next": "15.1.4",
+    "next": "15.5.14",
     "react-instantsearch-core": "7.15.3"
   },
   "peerDependencies": {
